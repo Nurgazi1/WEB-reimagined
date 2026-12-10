@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: black;
+  font-family: sans-serif;
+
+}
+
+.head-top {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding-block: 1rem;
+}
+
+.head-bottom {
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  padding-block: 1rem;
+}
+
+.head-container,
+.head-bt-left,
+.shipping,
+.secure,
+.authentic {
+  display: flex;
+}
+
+.head-container {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 3rem;
+  width: 100%;
+  max-width: 1300px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+.head-bt-left {
+  display: flex;
+  align-items: center;
+  justify-self: end;
+  gap: 2rem;
+}
+
+.shipping,
+.secure,
+.authentic {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.head-bt-left i {
+  font-size: 2rem;
+}
+
+.titleCard {
+  text-align: center;
+  white-space: nowrap;
+}
+
+.forms {
+  display: flex;
+  align-items: center;
+  justify-self: end;
+  gap: 1.25rem;
+}
+
+.forms button {
+  background-color: white;
+  border: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.forms i {
+  color: black;
+  font-size: 1.3rem;
+}
+
+.searchbox {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.searchbox input {
+  padding: 0.5rem 0.8rem;
+  border: none;
+  border-radius: 20px;
+  background-color: #dcdcdc;
+}
+
+.searchbox i {
+  font-size: 0.7rem;
+  position: absolute;
+  padding-left: 10.2rem;
+  pointer-events: none;
+}
+
+.searchbox input:focus {
+  outline: none;
+}
+
+nav {
+  background-color: black;
+  padding-block: 1rem;
+  display: flex;
+  justify-content: center;
+  font-family: sans-serif;
+}
+
+.nav-content {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.nav-content a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
